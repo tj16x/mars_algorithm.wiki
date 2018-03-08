@@ -14,11 +14,6 @@ and then change directory
 ```
 foo@bar:~$ cd mars_algorithm
 ```
-Inside the folder, you will find the following items 
-```
-foo@bar:~$ ls 
-main.py       mars
-```
 
 ***
 
