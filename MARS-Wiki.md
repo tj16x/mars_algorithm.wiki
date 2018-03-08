@@ -19,11 +19,11 @@ foo@bar:~$ cd mars_algorithm
 
 **How to use MARS**
 
-First, you must ensure that that python modules "numpy" and "scipy" are installed on your local machine. A quick and easy way to install both of these packages is to use the python package manager "pip". First, install pip by issuing the command
+First, you must ensure that that python modules "numpy" and "scipy" are installed on your local machine. A quick and easy way to install python packages is to use "pip" package manager. First, install pip by issuing the command
 ```
 foo@bar:~$ sudo apt-get install python-pip 
 ```
-and then use pip to install the numpy and scipy modules
+Next, use pip to install the necessary modules on your local machine
 ```
 foo@bar:~$ sudo pip install numpy scipy
 ```
