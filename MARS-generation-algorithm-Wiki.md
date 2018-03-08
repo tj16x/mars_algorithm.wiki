@@ -21,3 +21,5 @@ Inside this folder you will find the files
 **Minimal Working Example**
 
 **Heightmap Visualisation** 
+
+**Computational aspects of MARS**
