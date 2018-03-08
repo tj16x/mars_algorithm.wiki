@@ -29,6 +29,8 @@ On the command line type
 foo@bar:~$ python main.py
 ```
 
+which will produce the following output
+
 ***
 
 **Minimal Working Example**
