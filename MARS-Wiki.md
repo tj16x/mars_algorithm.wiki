@@ -81,9 +81,16 @@ s.save(fout)
 
 **Minimal Working Example**
 
+To run MARS, issue the following command 
+```
+foo@bar:~$ python main.py
+```
+
 ***
 
 **Computational aspects of MARS**
+
+Under construction.
 
 ***
 
