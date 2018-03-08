@@ -19,7 +19,7 @@ foo@bar:~$ cd mars_algorithm
 
 **How to use MARS**
 
-Using your favourite text editor (e.g. vi), open main.py the command line type
+Use your favourite text editor (e.g. vi) to open the python script
 ```
 foo@bar:~$ vi main.py
 ```
