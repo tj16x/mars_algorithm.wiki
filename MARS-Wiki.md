@@ -86,6 +86,8 @@ To run MARS, issue the following command
 foo@bar:~$ python main.py
 ```
 
+If you encounter an error, please email thomas.jelly@glasgow.ac.uk for support.
+
 ***
 
 **Computational aspects of MARS**
