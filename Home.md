@@ -1,1 +1,1 @@
-Welcome to the mars_algorithm wiki!
+Multi-scale Anisotropic Rough Surface (MARS) generation algorithm.
