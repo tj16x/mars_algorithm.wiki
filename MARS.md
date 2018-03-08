@@ -1,0 +1,23 @@
+**Multi-scale Anisotropic Rough Surface** (*MARS*) generation algorithm -  Thomas O. Jelly, 2018.
+
+Welcome to MARS...
+
+**Installation**
+
+Clone the repo via the command line
+```
+foo@bar:~$ git clone https://github.com/tj16x/mars_algorithm
+```
+Change directory 
+```
+foo@bar:~$ cd mars_algorithm
+```
+and then list the contents
+```
+foo@bar:~$ ls 
+```
+Inside this folder you will find the files
+
+**Minimal Working Example**
+
+**Heightmap Visualisation** 
