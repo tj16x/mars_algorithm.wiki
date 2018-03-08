@@ -23,7 +23,7 @@ First, you must ensure that that python modules "numpy" and "scipy" are installe
 ```
 foo@bar:~$ sudo apt-get install python-pip 
 ```
-Next, install the numpy and scipy modules by issuing the pip command 
+Next, install the numpy and scipy modules by issuing the command 
 ```
 foo@bar:~$ sudo pip install numpy scipy
 ```
