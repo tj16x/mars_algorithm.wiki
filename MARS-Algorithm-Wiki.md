@@ -1,10 +1,10 @@
 ### **Multi-scale Anisotropic Rough Surface** (MARS) Algorithm 
 
-*Thomas O. Jelly*
+Thomas O. Jelly / 2018.
 
 ***
 
-**Installation**
+**How to install MARS**
 
 Clone the repo via the command line
 ```
@@ -17,8 +17,17 @@ foo@bar:~$ cd mars_algorithm
 Inside the folder, you will find the following items 
 ```
 foo@bar:~$ ls 
+main.py       mars
 ```
-Inside this folder you will find the files
+
+***
+
+**How to use MARS**
+
+On the command line type
+```
+foo@bar:~$ python main.py
+```
 
 ***
 
