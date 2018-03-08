@@ -27,5 +27,5 @@ Inside this folder you will find the files
 **References**
 
 **Acknowledgments**
-This work was funded [Engineering and Physical Sciences Research Council (EPSRC) Grant EP/P004687/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/P004687/1).
+This work was carried at the University of Glasgow and was funded by the [Engineering and Physical Sciences Research Council (EPSRC) Grant EP/P004687/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/P004687/1). T.O.J. extends his personal thanks to Dr. A. Busse, Dr. S. Sarakinos and Mr. O. Zhdanov for their help and support.
 
