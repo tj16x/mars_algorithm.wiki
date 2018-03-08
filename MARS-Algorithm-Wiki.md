@@ -1,6 +1,8 @@
-**Multi-scale Anisotropic Rough Surface** (*MARS*) generation algorithm -  Thomas O. Jelly, 2018.
+**Multi-scale Anisotropic Rough Surface** (*MARS*) Algorithm - Thomas O. Jelly.
 
 Welcome to MARS...
+
+***
 
 **Installation**
 
@@ -18,15 +20,22 @@ foo@bar:~$ ls
 ```
 Inside this folder you will find the files
 
+***
+
 **Minimal Working Example**
 
-**File structure** 
+***
 
 **Computational aspects of MARS**
 
+***
+
 **References**
+
+***
 
 **Acknowledgments**
 
 This work was carried out at the [University of Glasgow](https://www.gla.ac.uk/colleges/scienceengineering/) and was funded by the [Engineering and Physical Sciences Research Council (EPSRC) Grant EP/P004687/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/P004687/1). T.O.J. extends personal thanks to Dr. A. Busse, Dr. S. Sarakinos and Mr. O. Zhdanov for their help and support.
 
+***
