@@ -1,6 +1,6 @@
-**Multi-scale Anisotropic Rough Surface** (*MARS*) Algorithm - Thomas O. Jelly.
+### **Multi-scale Anisotropic Rough Surface** (*MARS*) Algorithm 
 
-Welcome to MARS...
+Thomas O. Jelly - 2018.
 
 ***
 
