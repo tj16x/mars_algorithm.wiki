@@ -8,11 +8,11 @@ Clone the repo via the command line
 ```
 foo@bar:~$ git clone https://github.com/tj16x/mars_algorithm
 ```
-Change directory 
+and then change directory 
 ```
 foo@bar:~$ cd mars_algorithm
 ```
-and then list the contents
+Inside the folder, you will find the following items 
 ```
 foo@bar:~$ ls 
 ```
