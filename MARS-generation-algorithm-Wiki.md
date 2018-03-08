@@ -25,3 +25,7 @@ Inside this folder you will find the files
 **Computational aspects of MARS**
 
 **References**
+
+**Acknowledgments**
+This work was funded [Engineering and Physical Sciences Research Council (EPSRC) Grant EP/P004687/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/P004687/1).
+
