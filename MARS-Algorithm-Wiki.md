@@ -34,7 +34,7 @@ Inside this folder you will find the files
 
 [Patir, N., 1978. A numerical procedure for random generation of rough surfaces. Wear, 47(2), pp.263-277](https://www.sciencedirect.com/science/article/pii/0043164878901576).
 
-[Shewchuk, J. R., 1994. An Introduction to the Conjugate Gradient Method. Without the Agonizing Pain. Edition 11. 4. School of Computer Science. Carnegie Mellon University. Pittsburgh, PA 15213](https://www.cs.cmu.edu/~quake-papers/painless-conjugate-gradient.pdf).
+[Shewchuk, J. R., 1994. An Introduction to the Conjugate Gradient Method Without the Agonizing Pain. Edition 11. 4. School of Computer Science. Carnegie Mellon University. Pittsburgh, PA 15213](https://www.cs.cmu.edu/~quake-papers/painless-conjugate-gradient.pdf).
 
 ***
 
