@@ -27,7 +27,7 @@ Next, install the numpy and scipy modules by issuing the command
 ```
 foo@bar:~$ sudo pip install numpy scipy
 ```
-
+Both modules will now be available for use.
 ***
 
 **Minimal Working Example**
