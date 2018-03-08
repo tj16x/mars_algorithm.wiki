@@ -1,1 +1,1 @@
-Multi-scale Anisotropic Rough Surface (MARS) generation algorithm.
+**Multi-scale Anisotropic Rough Surface** (*MARS*) generation algorithm.
