@@ -8,7 +8,7 @@ Thomas O. Jelly / 2018.
 
 **How to install MARS**
 
-Clone the repo via the command line
+Clone the repo by issuing the command
 ```
 foo@bar:~$ git clone https://github.com/tj16x/mars_algorithm
 ```
