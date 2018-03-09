@@ -99,13 +99,15 @@ If you encounter an error, please email thomas.jelly@glasgow.ac.uk for support.
 ***
 
 **Brief description of MARS**
-MARS generates surfaces by correlating the elements of Gaussian random matrices using a moving averaged (MA) method. This method of surface generation was devised first by Patir (1978) and has been extended here to have doubly periodic boundary conditions. The surface generation algorithm can be summarised in four steps:
-1.
-2.
-3.
-4.
 
-More information can be found Patir (1978) and Bakalos (2013). An overview of non-linear conjugate gradient methods are 
+MARS generates irregular heightmaps by correlating the elements of Gaussian random matrices using a moving average (MA) process. This  surface generation method was devised first by Patir (1978) and has been extended here to have periodic boundary conditions. The surface generation algorithm can be summarised in four steps:
+
+1. Specify an autocorrelation coefficient function (ACF) in order to control the average size and orientation of the surface  features.
+2. Solve a set of simultaneous non-linear equations using a non-linear conjugate gradient (NCGM) method in order to obtain a set of MA coefficients.
+3. Generate a Gaussian random number matrix.
+4. Take linear combinations of the Gaussian random matrix using the MA coefficients to produce a heightmap.
+
+Additional details of the surface generation algorithm can be found in work done by Patir (1978). An overview of non-linear conjugate gradient methods is provided by Shewchuk (1994).
 
 Under construction.
 
