@@ -107,9 +107,7 @@ MARS generates irregular heightmaps by correlating the elements of Gaussian rand
 3. Generate a Gaussian random number matrix.
 4. Take linear combinations of the Gaussian random matrix using the MA coefficients to produce a heightmap.
 
-Additional details of the surface generation algorithm can be found in work done by Patir (1978). An overview of non-linear conjugate gradient methods is provided by Shewchuk (1994).
-
-Under construction.
+Additional details of the surface generation algorithm are provided by Patir (1978). A detailed overview of non-linear conjugate gradient methods is provided by Shewchuk (1994).
 
 ***
 
