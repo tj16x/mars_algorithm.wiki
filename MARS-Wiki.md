@@ -21,11 +21,7 @@ Finally, list the contents of the working directory
 foo@bar:~$ ls
 heightmap.dat main.py       mars
 ```
-where each item is one of the following
-1. *heightmap.dat* - An example heightmap file.
-2. *main.py* - A python script which can be used to create new heightmaps.
-3. *mars* - A directory that contains the MARS source code. 
-***
+where *heightmap.dat* is an example heightmap file, *main.py* is a python script which can be used to create new heightmaps and  *mars* is a directory that contains the source code of the MARS algorithm. 
 
 **Module dependencies for MARS**
 
