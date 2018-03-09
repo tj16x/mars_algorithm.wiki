@@ -73,11 +73,12 @@ To run MARS, issue the following command
 foo@bar:~$ python main.py
 ```
 
+
 Open the heightmap.dat file using your favourite text editor (e.g. vi) by issuing the command
 ```
-foo@bar:~$ vi heightmap.dat main.py
+foo@bar:~$ vi heightmap.dat
 ```
-which 
+and you should see
 ```
 128
 128
@@ -88,6 +89,9 @@ which
 2       0        0.501365167224
 3       0       -0.049224044147
 4       0        0.834137286520
+.       .              .
+.       .              . 
+.       .              .
 ```
 
 If you encounter an error, please email thomas.jelly@glasgow.ac.uk for support.
