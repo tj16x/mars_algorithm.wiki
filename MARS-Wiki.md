@@ -23,8 +23,8 @@ heightmap.dat main.py       mars
 ```
 where each item is one of the following
 1. *heightmap.dat* - An example heightmap file.
-2. *main.py* - A python script which can be used to create new heightmaps using the mars module.
-3. *mars* - The directory that contains the mars module. 
+2. *main.py* - A python script which can be used to create new heightmaps.
+3. *mars* - A directory that contains the MARS source code. 
 ***
 
 **Module dependencies for MARS**
@@ -98,14 +98,14 @@ If you encounter an error, please email thomas.jelly@glasgow.ac.uk for support.
 
 ***
 
-**Brief description of MARS**
+**Brief description of MARS algorithm**
 
 MARS generates irregular heightmaps by correlating the elements of Gaussian random matrices using a moving average (MA) process. This  surface generation method was devised first by Patir (1978) and has been extended here to have periodic boundary conditions. The surface generation algorithm can be summarised in four steps:
 
 1. Specify an autocorrelation coefficient function (ACF) in order to control the average size and orientation of the surface  features.
 2. Solve a set of simultaneous non-linear equations using a non-linear conjugate gradient (NCGM) method in order to obtain a set of MA coefficients.
 3. Generate a Gaussian random number matrix.
-4. Take linear combinations of the Gaussian random matrix using the MA coefficients to produce a heightmap.
+4. Taking weighted linear combinations of the Gaussian random matrix using the MA coefficients to produce a heightmap.
 
 Additional details of the surface generation algorithm are provided by Patir (1978). A detailed overview of non-linear conjugate gradient methods is provided by Shewchuk (1994).
 
