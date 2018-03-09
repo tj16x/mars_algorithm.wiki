@@ -8,15 +8,23 @@ Thomas O. Jelly / 2018.
 
 **How to install MARS**
 
-Clone the repo by issuing the command
+First, clone the repo by issuing the command
 ```
 foo@bar:~$ git clone https://github.com/tj16x/mars_algorithm
 ```
-and then change directory 
+Second, change directory by issuing the command
 ```
 foo@bar:~$ cd mars_algorithm
 ```
-
+Finally, list the contents of the directory
+```
+foo@bar:~$ ls
+```
+which should return
+```
+heightmap.dat main.py       mars
+```
+where heightmap.dat is an example heightmap, main.py and the mars folder contains the surface class. 
 ***
 
 **How to use MARS**
@@ -58,6 +66,6 @@ Under construction.
 
 **Acknowledgments**
 
-This work was carried out at the [University of Glasgow](https://www.gla.ac.uk/colleges/scienceengineering/) and was funded by the [Engineering and Physical Sciences Research Council (EPSRC) Grant EP/P004687/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/P004687/1). T.O.J. extends personal thanks to Dr. A. Busse, Dr. S. Sarakinos and Mr. O. Zhdanov for their help and support.
+This work was carried out at the [University of Glasgow](https://www.gla.ac.uk/colleges/scienceengineering/) and was funded by the [Engineering and Physical Sciences Research Council (EPSRC) Grant EP/P004687/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/P004687/1). T.O.J. extends personal thanks to Dr. A. Busse, Dr. S. Sarakinos, Dr. E. R. Smith and Mr. O. Zhdanov for their help and support.
 
 ***
