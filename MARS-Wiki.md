@@ -12,24 +12,46 @@ First, clone the repo by issuing the command
 ```
 foo@bar:~$ git clone https://github.com/tj16x/mars_algorithm
 ```
-Second, change directory by issuing the command
+Next, change directory by issuing the command
 ```
 foo@bar:~$ cd mars_algorithm
 ```
-Finally, list the contents of the directory
+Finally, list the contents of the working directory
 ```
 foo@bar:~$ ls
-```
-which should return
-```
 heightmap.dat main.py       mars
 ```
-where heightmap.dat is an example heightmap, main.py and the mars folder contains the surface class. 
+where each item is one of the following
+1. *heightmap.dat* - An example heightmap file.
+2. *main.py* - A python script which can be used to create new heightmaps using the mars module.
+3. *mars* - The directory that contains the mars module. 
 ***
 
-**How to use MARS**
+**Module dependencies for MARS**
 
-First, you must ensure that the python modules "numpy" and "scipy" are installed on your local machine. A quick and easy way to do this is to use the "pip" python package manager. First, install pip by issuing the command
+First, you must ensure that the python modules "numpy" and "scipy" are installed on your local machine. To check if both the numpy and scipy modules are available for use, simply drop into a python shell
+```
+foo@bar:~$ python
+```
+and then import the sys module
+```
+>>> import sys
+```
+If both modules are available then you will see
+```
+>>> 'numpy' in sys.modules
+True
+>>> 'scipy' in sys.modules
+True
+```
+If neither module is available then you will see
+```
+>>> 'numpy' in sys.modules
+False
+>>> 'scipy' in sys.modules
+False
+```
+A quick and easy way install both these modules is to use the "pip" python package manager. First, install pip by issuing the command
 ```
 foo@bar:~$ sudo apt-get install python-pip 
 ```
@@ -37,6 +59,8 @@ Next, install the numpy and scipy modules by issuing the command
 ```
 foo@bar:~$ sudo pip install numpy scipy
 ```
+If the installation is successful, then both modules will be available for use.
+
 ***
 
 **Minimal Working Example**
