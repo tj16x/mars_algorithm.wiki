@@ -98,7 +98,14 @@ If you encounter an error, please email thomas.jelly@glasgow.ac.uk for support.
 
 ***
 
-**Computational aspects of MARS**
+**Brief description of MARS**
+MARS generates surfaces by correlating the elements of Gaussian random matrices using a moving averaged (MA) method. This method of surface generation was devised first by Patir (1978) and has been extended here to have doubly periodic boundary conditions. The surface generation algorithm can be summarised in four steps:
+1.
+2.
+3.
+4.
+
+More information can be found Patir (1978) and Bakalos (2013). An overview of non-linear conjugate gradient methods are 
 
 Under construction.
 
