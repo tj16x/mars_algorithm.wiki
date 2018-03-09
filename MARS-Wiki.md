@@ -100,7 +100,7 @@ If you encounter an error, please email thomas.jelly@glasgow.ac.uk for support.
 
 **Brief description of MARS algorithm**
 
-MARS generates irregular heightmaps by correlating the elements of Gaussian random matrices using a moving average (MA) process. This  surface generation method was devised first by Patir (1978) and has been extended here to have periodic boundary conditions. The surface generation algorithm can be summarised in four steps:
+MARS generates irregular heightmaps by correlating the elements of Gaussian random matrices using a moving average (MA) process. This  surface generation method was devised first by Patir (1978) and has been extended here to have periodic boundary conditions. The MARS algorithm can be summarised in four steps:
 
 1. Specify an autocorrelation coefficient function (ACF) in order to control the average size and orientation of the surface  features.
 2. Solve a set of simultaneous non-linear equations using a non-linear conjugate gradient (NCGM) method in order to obtain a set of MA coefficients.
@@ -121,6 +121,6 @@ Additional details of the surface generation algorithm are provided by Patir (19
 
 **Acknowledgments**
 
-This work was carried out at the [University of Glasgow](https://www.gla.ac.uk/colleges/scienceengineering/) and was funded by the [Engineering and Physical Sciences Research Council (EPSRC) Grant EP/P004687/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/P004687/1). T.O.J. extends personal thanks to Dr. A. Busse, Dr. S. Sarakinos, Dr. E. R. Smith and Mr. O. Zhdanov for their help and support.
+This work was carried out at the [University of Glasgow](https://www.gla.ac.uk/colleges/scienceengineering/) and was funded by the [Engineering and Physical Sciences Research Council (EPSRC) Grant EP/P004687/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/P004687/1). T.O.J. extends personal thanks to Dr. A. Busse, Dr. S. Sarakinos, Mr. O. Zhdanov and Dr. E. R. Smith for their help and support.
 
 ***
