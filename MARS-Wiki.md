@@ -105,7 +105,7 @@ MARS generates irregular heightmaps by correlating the elements of Gaussian rand
 1. Specify an autocorrelation coefficient function (ACF) in order to control the average size and orientation of the surface  features.
 2. Solve a set of simultaneous non-linear equations using a non-linear conjugate gradient (NCGM) method in order to obtain a set of MA coefficients.
 3. Generate a Gaussian random number matrix.
-4. Taking weighted linear combinations of the Gaussian random matrix using the MA coefficients to produce a heightmap.
+4. Take weighted linear combinations of the Gaussian random matrix using the MA coefficients in order to produce a heightmap.
 
 Additional details of the surface generation algorithm are provided by Patir (1978). A detailed overview of non-linear conjugate gradient methods is provided by Shewchuk (1994).
 
