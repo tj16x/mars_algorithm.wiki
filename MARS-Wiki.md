@@ -33,25 +33,32 @@ First, you must ensure that the python modules "numpy" and "scipy" are installed
 ```
 foo@bar:~$ python
 ```
-and then import the sys module
+import the sys module
 ```
 >>> import sys
 ```
-If both modules are available then you will see
+and then type 
 ```
 >>> 'numpy' in sys.modules
-True
->>> 'scipy' in sys.modules
+```
+If the numpy module is available then you will see 
+```
 True
 ```
+A similar check can applied to the scipy module
+```
+>>> ('scipy') in sys.modules
+True
+```
+
 If neither module is available then you will see
 ```
->>> 'numpy' in sys.modules
+>>> ('numpy') in sys.modules
 False
->>> 'scipy' in sys.modules
+>>> ('scipy') in sys.modules
 False
 ```
-A quick and easy way install both these modules is to use the "pip" python package manager. First, install pip by issuing the command
+A quick and easy way to install python modules is to use the "pip" package manager. First, install pip by issuing the command
 ```
 foo@bar:~$ sudo apt-get install python-pip 
 ```
@@ -68,6 +75,23 @@ If the installation is successful, then both modules will be available for use.
 To run MARS, issue the following command 
 ```
 foo@bar:~$ python main.py
+```
+
+Open the heightmap.dat file using your favourite text editor (e.g. vi) by issuing the command
+```
+foo@bar:~$ vi heightmap.dat main.py
+```
+which 
+```
+128
+128
+1.000000000000
+1.000000000000
+0       0        0.220521391210
+1       0       -0.047684731551
+2       0        0.501365167224
+3       0       -0.049224044147
+4       0        0.834137286520
 ```
 
 If you encounter an error, please email thomas.jelly@glasgow.ac.uk for support.
