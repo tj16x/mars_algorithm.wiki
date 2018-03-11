@@ -36,6 +36,8 @@ heightmap.dat main.py       mars
 ```
 where *heightmap.dat* is an example heightmap file, *main.py* is a python script which can be used to create new heightmaps and  *mars* is a directory that contains the source code of the MARS algorithm. 
 
+***
+
 **Module dependencies for MARS**
 
 First, you must ensure that the python modules "numpy" and "scipy" are installed on your local machine. To check if both the numpy and scipy modules are available for use, simply drop into a python shell
