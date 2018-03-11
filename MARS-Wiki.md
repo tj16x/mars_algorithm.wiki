@@ -25,22 +25,22 @@ First, clone the repo by issuing the command
 ```
 foo@bar:~$ git clone https://github.com/tj16x/mars_algorithm
 ```
-Next, change directory by issuing the command
+and then change directory 
 ```
 foo@bar:~$ cd mars_algorithm
 ```
-Finally, list the contents of the working directory
+The contents of this directory are as follows
 ```
 foo@bar:~$ ls
 heightmap.dat main.py       mars
 ```
-where *heightmap.dat* is an example heightmap file, *main.py* is a python script which can be used to create new heightmaps and  *mars* is a directory that contains the source code of the MARS algorithm. 
+where *heightmap.dat* is an example heightmap file, *main.py* is a python script which can be used to create new heightmaps and  *mars* is a directory that contains the MARS algorithm source code.
 
 ***
 
 **Module dependencies for MARS**
 
-First, you must ensure that the python modules "numpy" and "scipy" are installed on your local machine. To check if both the numpy and scipy modules are available for use, simply drop into a python shell
+Before using the MARS algorithm, you must first ensure that the python modules "numpy" and "scipy" are installed on your local machine. To check if both the numpy and scipy modules are available for use, simply drop into a python shell
 ```
 foo@bar:~$ python
 ```
