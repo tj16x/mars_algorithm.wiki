@@ -111,7 +111,7 @@ and you should see
 
 ***
 
-** Some example surfaces **
+**Some example surfaces**
 
 ***
 
