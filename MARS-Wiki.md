@@ -6,9 +6,9 @@ Thomas O. Jelly / 2018.
 
 **Description of MARS algorithm**
 
-The MARS algorithm generates irregular heightmaps by correlating the elements of Gaussian random matrices using a moving average (MA) process. The MARS algorithm is largely based upon the method of Patir (1978) and has been extended here to have periodic boundary conditions. The MARS algorithm has been implemented in Python.
+The MARS algorithm generates irregular heightmaps by correlating the elements of Gaussian random matrices using a moving average (MA) process. The MARS algorithm is largely based upon the method of Patir (1978) and has been extended here to have periodic boundary conditions. 
 
-The MARS algorithm can be summarised in four steps:
+The MARS algorithm can be summarised in 4 steps:
 
 1. Specify an autocorrelation coefficient function (ACF) in order to control the average size and orientation of the surface  features.
 2. Solve a set of simultaneous non-linear equations using a non-linear conjugate gradient (NCGM) method in order to obtain a set of MA coefficients.
