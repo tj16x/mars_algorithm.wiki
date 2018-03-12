@@ -81,13 +81,6 @@ Next, install the numpy and scipy modules by issuing the command
 foo@bar:~$ sudo pip install numpy scipy
 ```
 If the installation is successful, then both modules will be available for use.
-```
->>> import sys
->>> 'numpy' in sys.modules
-True
->>> 'scipy' in sys.modules
-True
-```
 
 ***
 
