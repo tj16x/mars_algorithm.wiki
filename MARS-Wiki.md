@@ -40,7 +40,9 @@ where *heightmap.dat* is an example heightmap file, *main.py* is a python script
 
 **Module dependencies for MARS**
 
-Before using the MARS algorithm, you must first ensure that the python modules "numpy" and "scipy" are installed on your local machine. To check if both the numpy and scipy modules are available for use, simply drop into a python shell
+Before using the MARS algorithm, you must first ensure that the python modules "numpy" and "scipy" are installed on your local machine. 
+
+To check if both the numpy and scipy modules are available for use, simply drop into a python shell
 ```
 foo@bar:~$ python
 ```
@@ -58,15 +60,16 @@ True
 ```
 A similar check can applied to the scipy module
 ```
->>> ('scipy') in sys.modules
+>>> 'scipy' in sys.modules
 True
 ```
 
 If neither module is available then you will see
 ```
->>> ('numpy') in sys.modules
+>>> import sys
+>>> 'numpy' in sys.modules
 False
->>> ('scipy') in sys.modules
+>>> 'scipy' in sys.modules
 False
 ```
 A quick and easy way to install python modules is to use the "pip" package manager. First, install pip by issuing the command
@@ -78,6 +81,13 @@ Next, install the numpy and scipy modules by issuing the command
 foo@bar:~$ sudo pip install numpy scipy
 ```
 If the installation is successful, then both modules will be available for use.
+```
+>>> import sys
+>>> 'numpy' in sys.modules
+True
+>>> 'scipy' in sys.modules
+True
+```
 
 ***
 
