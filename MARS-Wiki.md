@@ -42,12 +42,16 @@ where *heightmap.dat* is an example heightmap file, *main.py* is a python script
 
 Before using the MARS algorithm, you must first ensure that the python modules "numpy" and "scipy" are installed on your local machine. 
 
-To check if the numpy module is installed and available for use, issue the following commands
+If the numpy module is already installed on your local machine, then you will be able to reproduce the following code
 ```
 foo@bar:~$ python -c "import numpy"
 foo@bar:~$ echo $?
 0                                # numpy exists in system
+```
+A similar test can applied to check if the scipy module is available for use. 
 
+If either of the modules are unavailable, then you will encounter an error. For example, if the scipy module is unavailable, then you will be able to reproduce the following code
+```
 foo@bar:~$ python -c "import scipy"
 Traceback (most recent call last):
   File "<string>", line 1, in <module>
